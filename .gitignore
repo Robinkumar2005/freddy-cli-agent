@@ -1,0 +1,27 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+agent.log
+
+# Agent Workspace Files
+agent_workspace/
+
+# VS Code Settings
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
